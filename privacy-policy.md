@@ -1,4 +1,6 @@
-# Privacy Policy for Slipcase
+---
+title: Privacy Policy for Slipcase
+---
 
 **Last Updated: December 31, 2026**
 
